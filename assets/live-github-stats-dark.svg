@@ -13,7 +13,7 @@
 <rect x="114.5" y="41" width="90.5" height="46" fill="#090D08" stroke="#344B32"/>
 <rect x="122.5" y="50" width="5" height="5" fill="#344B32" shape-rendering="crispEdges"/>
 <text x="131.5" y="55.5" font-family="monospace" font-size="7.8" font-weight="700" fill="#58734A">PUBLIC REPOS</text>
-<text x="122.5" y="77" font-family="monospace" font-size="16.5" font-weight="800" fill="#C4E6A0">0</text>
+<text x="122.5" y="77" font-family="monospace" font-size="16.5" font-weight="800" fill="#C4E6A0">2</text>
 <rect x="213.0" y="41" width="90.5" height="46" fill="#090D08" stroke="#344B32"/>
 <rect x="221.0" y="50" width="5" height="5" fill="#344B32" shape-rendering="crispEdges"/>
 <text x="230.0" y="55.5" font-family="monospace" font-size="7.8" font-weight="700" fill="#58734A">FOLLOWERS</text>
