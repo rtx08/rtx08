@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="418" height="160" viewBox="0 0 418 160" role="img" aria-label="Live Activity Log for @RTX08">
+  <title>Activity Log — @RTX08</title>
+  <defs>
+    <pattern id="scan-lact-crt-terminal-dark-c2-zip-bottom-r1-0-d" width="4" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="4" y2="0" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+  
+  <rect x="0.5" y="0.5" width="417" height="159" fill="#090D08" stroke="#344B32" stroke-width="1"/>
+  <rect x="1" y="1" width="416" height="24" fill="#202A21"/>
+  <line x1="1" y1="25.5" x2="417" y2="25.5" stroke="#344B32" stroke-width="1"/>
+  <circle cx="14" cy="13" r="3.2" fill="#344B32"/>
+  <circle cx="25" cy="13" r="3.2" fill="#344B32"/>
+  <circle cx="36" cy="13" r="3.2" fill="#344B32"/>
+  <text x="49" y="16.5" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="10" font-weight="700" fill="#C4E6A0">[project focus]</text>
+  <text x="404" y="16.5" text-anchor="end" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.5" fill="#58734A">@RTX08</text>
+  <rect x="1" y="26" width="416" height="133" fill="url(#scan-lact-crt-terminal-dark-c2-zip-bottom-r1-0-d)"/>
+  
+  <rect x="16" y="46" width="36" height="15" fill="#202A21"/>
+  <text x="34" y="57" text-anchor="middle" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="8.2" font-weight="700" fill="#C4E6A0">BUILD</text>
+  <text x="61" y="57" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="11.5" font-weight="600" fill="#C4E6A0">Telegram bots · Python automation</text>
+  <text x="402" y="57" text-anchor="end" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.2" fill="#58734A">PY</text><line x1="16" y1="71" x2="402" y2="71" stroke="#344B32" stroke-width="0.8"/>
+  <rect x="16" y="79" width="36" height="15" fill="#202A21"/>
+  <text x="34" y="90" text-anchor="middle" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="8.2" font-weight="700" fill="#C4E6A0">APPS</text>
+  <text x="61" y="90" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="11.5" font-weight="600" fill="#C4E6A0">Android apps · Kotlin &amp; Android Studio</text>
+  <text x="402" y="90" text-anchor="end" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.2" fill="#58734A">KT</text><line x1="16" y1="104" x2="402" y2="104" stroke="#344B32" stroke-width="0.8"/>
+  <rect x="16" y="112" width="36" height="15" fill="#202A21"/>
+  <text x="34" y="123" text-anchor="middle" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="8.2" font-weight="700" fill="#C4E6A0">STUDY</text>
+  <text x="61" y="123" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="11.5" font-weight="600" fill="#C4E6A0">Cybersecurity · networks &amp; systems</text>
+  <text x="402" y="123" text-anchor="end" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.2" fill="#58734A">SEC</text>
+</svg>

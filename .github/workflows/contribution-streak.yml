@@ -1,0 +1,54 @@
+name: contribution streak panel
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - scripts/update_contribution_streak.py
+      - .github/workflows/contribution-streak.yml
+  schedule:
+    - cron: "17 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-panel-updates
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out profile
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Install image dependencies
+        run: python -m pip install cairosvg pillow
+      - name: Generate live contribution streak
+        run: python scripts/update_contribution_streak.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Rebuild responsive profile composites
+        run: |
+          python scripts/build_mobile_panels.py
+          python scripts/build_responsive_panels.py
+      - name: Commit updated panel
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/live-commit-streak-dark.svg assets/live-commit-streak-light.svg assets/companion-mobile-dark.gif assets/companion-mobile-light.gif assets/mobile-*.svg assets/desktop-*.svg
+          if git diff --cached --quiet; then
+            echo "Contribution streak panel is already current."
+          else
+            git commit -m "Update contribution streak panel"
+            git push
+          fi

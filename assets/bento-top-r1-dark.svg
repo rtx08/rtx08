@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="48" viewBox="0 0 846 48" role="img" aria-label="RTX08 — MinMax Runway Strip">
+  <title>HZS — Runway Strip</title>
+  <style>
+    @keyframes rwave_dark { from { stroke-dashoffset: 750; } to { stroke-dashoffset: 0; } }
+    .rwave-dark { animation: rwave_dark 3.2s linear infinite; }
+    @media (prefers-reduced-motion: reduce) { .rwave-dark { animation: none !important; } }
+  </style>
+  
+  <rect x="0.5" y="0.5" width="845" height="47" fill="#090D08" stroke="#344B32" stroke-width="1"/>
+  <rect x="1" y="1" width="80" height="46" fill="#202A21"/>
+  <line x1="81.5" y1="1" x2="81.5" y2="47" stroke="#344B32" stroke-width="1"/>
+  
+  <text x="4" y="32" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="24" font-weight="700" fill="#C4E6A0">RTX08</text>
+  
+  <line x1="90" y1="24" x2="840" y2="24" stroke="#202A21" stroke-dasharray="2 4" stroke-width="0.9"/>
+  <path d="M 90 24 L 118 24 L 126 22 L 132 24 L 139 24 L 146 12 L 153 38 L 161 16 L 168 24 L 181 24 L 194 21 L 206 24 L 230 24 L 277.5 24 L 277.5 24 L 305.5 24 L 313.5 22 L 319.5 24 L 326.5 24 L 333.5 12 L 340.5 38 L 348.5 16 L 355.5 24 L 368.5 24 L 381.5 21 L 393.5 24 L 417.5 24 L 465 24 L 465 24 L 493 24 L 501 22 L 507 24 L 514 24 L 521 12 L 528 38 L 536 16 L 543 24 L 556 24 L 569 21 L 581 24 L 605 24 L 652.5 24 L 652.5 24 L 680.5 24 L 688.5 22 L 694.5 24 L 701.5 24 L 708.5 12 L 715.5 38 L 723.5 16 L 730.5 24 L 743.5 24 L 756.5 21 L 768.5 24 L 792.5 24 L 840 24" fill="none" stroke="#344B32" stroke-width="1.1" stroke-linecap="square" stroke-linejoin="miter" pathLength="750"/>
+  <path class="rwave-dark" d="M 90 24 L 118 24 L 126 22 L 132 24 L 139 24 L 146 12 L 153 38 L 161 16 L 168 24 L 181 24 L 194 21 L 206 24 L 230 24 L 277.5 24 L 277.5 24 L 305.5 24 L 313.5 22 L 319.5 24 L 326.5 24 L 333.5 12 L 340.5 38 L 348.5 16 L 355.5 24 L 368.5 24 L 381.5 21 L 393.5 24 L 417.5 24 L 465 24 L 465 24 L 493 24 L 501 22 L 507 24 L 514 24 L 521 12 L 528 38 L 536 16 L 543 24 L 556 24 L 569 21 L 581 24 L 605 24 L 652.5 24 L 652.5 24 L 680.5 24 L 688.5 22 L 694.5 24 L 701.5 24 L 708.5 12 L 715.5 38 L 723.5 16 L 730.5 24 L 743.5 24 L 756.5 21 L 768.5 24 L 792.5 24 L 840 24" fill="none" stroke="#C4E6A0" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter" stroke-dasharray="92 658" pathLength="750"/>
+</svg>

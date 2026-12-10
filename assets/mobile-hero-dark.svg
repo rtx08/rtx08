@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="418" height="390" viewBox="0 0 418 390">
+<rect x=".5" y=".5" width="417" height="389" fill="#090D08" stroke="#344B32"/>
+<rect x="1" y="1" width="416" height="28" fill="#202A21"/>
+<circle cx="14" cy="15" r="3" fill="#344B32"/><circle cx="25" cy="15" r="3" fill="#344B32"/><circle cx="36" cy="15" r="3" fill="#344B32"/>
+<text x="49" y="19" font-family="monospace" font-size="12" font-weight="700" fill="#C4E6A0">RTX08.exe</text>
+<text x="404" y="19" text-anchor="end" font-family="monospace" font-size="10" fill="#58734A">PROFILE / 01</text><text x="20" y="62" font-family="monospace" font-size="12" fill="#58734A">rtx08@github ~ $ whoami</text>
+<text x="20" y="98" font-family="monospace" font-size="27" font-weight="800" fill="#C4E6A0">RTX08</text>
+<text x="20" y="124" font-family="monospace" font-size="13" fill="#9ACB78">Cybersecurity student · bots &amp; apps</text>
+<line x1="20" y1="146" x2="398" y2="146" stroke="#344B32"/>
+<text x="20" y="174" font-family="monospace" font-size="11" font-weight="700" fill="#58734A">AGE</text>
+<text x="20" y="196" font-family="monospace" font-size="13" fill="#C4E6A0">20 years old</text>
+<text x="20" y="234" font-family="monospace" font-size="11" font-weight="700" fill="#58734A">STACK</text>
+<text x="20" y="256" font-family="monospace" font-size="13" fill="#C4E6A0">Python · Kotlin · C++ · HTML · CSS</text>
+<text x="20" y="294" font-family="monospace" font-size="11" font-weight="700" fill="#58734A">CONTACT</text>
+<text x="20" y="316" font-family="monospace" font-size="13" fill="#C4E6A0">Telegram @DNA44</text>
+<rect x="20" y="342" width="378" height="28" fill="#202A21" stroke="#344B32"/>
+<text x="32" y="361" font-family="monospace" font-size="12" font-weight="700" fill="#9ACB78">STATUS: RUNNING  //  CYBER-POWERED</text></svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="417" height="194" viewBox="0 0 417 194" role="img" aria-label="coming soon">
+  <rect x="0.5" y="0.5" width="416" height="193" fill="#FBFAF2" stroke="#BCC8AE" stroke-width="1"/>
+  <rect x="1" y="1" width="415" height="26" fill="#E9E8D7"/>
+  <line x1="1" y1="27.5" x2="416" y2="27.5" stroke="#BCC8AE" stroke-width="1"/>
+  <circle cx="14" cy="14" r="3" fill="#BCC8AE"/>
+  <text x="24" y="17.5" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="10.5" font-weight="700" fill="#202A21">[4] coming soon</text>
+  <text x="403" y="17.5" text-anchor="end" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.5" fill="#687B60">—</text>
+  <text x="16" y="54" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="10.5" fill="#58734A">&gt; github.com/RTX08</text>
+  <text x="16" y="82" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="11.5" fill="#58734A">New repositories will appear here automatically.</text>
+  <line x1="14" y1="146" x2="403" y2="146" stroke="#BCC8AE" stroke-width="1"/>
+  <text x="16" y="170" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="10" fill="#687B60">Create a public repository and this card fills itself</text>
+</svg>

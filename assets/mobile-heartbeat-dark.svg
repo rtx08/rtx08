@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="418" height="64" viewBox="0 0 418 64">
+<rect x=".5" y=".5" width="417" height="63" fill="#090D08" stroke="#344B32"/>
+<rect x="1" y="1" width="416" height="28" fill="#202A21"/>
+<circle cx="14" cy="15" r="3" fill="#344B32"/><circle cx="25" cy="15" r="3" fill="#344B32"/><circle cx="36" cy="15" r="3" fill="#344B32"/>
+<text x="49" y="19" font-family="monospace" font-size="12" font-weight="700" fill="#C4E6A0">RTX08</text>
+<text x="404" y="19" text-anchor="end" font-family="monospace" font-size="10" fill="#58734A">SYSTEM ONLINE</text><path d="M 18 47 L 92 47 L 101 45 L 108 47 L 118 47 L 126 33 L 135 59 L 145 39 L 153 47 L 184 47 L 194 44 L 202 47 L 229 47 L 237 34 L 246 58 L 256 39 L 264 47 L 400 47" fill="none" stroke="#9ACB78" stroke-width="2" stroke-linejoin="miter"/></svg>

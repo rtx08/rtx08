@@ -1,0 +1,79 @@
+name: profile companion and statistics
+
+on:
+  schedule:
+    - cron: "47 0 * * *"      # every day; the age in the header updates on the birthday
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - README.md
+      - .github/workflows/profile-panels.yml
+      - scripts/**
+      - assets/avatar.*
+      - assets/logo-ez.gif
+      - assets/hero-*.svg
+      - assets/bento-*.svg
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-panel-updates
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out profile
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Install image dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libcairo2
+          python -m pip install --upgrade pip
+          python -m pip install cairosvg pillow
+
+      - name: Update age and pixel avatar
+        run: |
+          python scripts/update_age.py
+          python scripts/pixelate_avatar.py
+
+      - name: Build animated companion panels
+        run: python scripts/generate_companion.py
+
+      - name: Refresh GitHub statistics, repositories and commits
+        run: |
+          python scripts/update_profile_stats.py
+          python scripts/update_projects.py
+          python scripts/update_latest_commits.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Build phone-first profile panels
+        run: |
+          python scripts/build_mobile_panels.py
+          python scripts/build_responsive_panels.py
+
+      - name: Commit generated panels
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets
+          if git diff --cached --quiet; then
+            echo "Profile panels are already current."
+          else
+            git commit -m "Refresh profile panels"
+            git push
+          fi

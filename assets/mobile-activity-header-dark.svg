@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="418" height="48" viewBox="0 0 418 48">
+<rect x=".5" y=".5" width="417" height="47" fill="#090D08" stroke="#344B32"/>
+<rect x="1" y="1" width="416" height="28" fill="#202A21"/>
+<circle cx="14" cy="15" r="3" fill="#344B32"/><circle cx="25" cy="15" r="3" fill="#344B32"/><circle cx="36" cy="15" r="3" fill="#344B32"/>
+<text x="49" y="19" font-family="monospace" font-size="12" font-weight="700" fill="#C4E6A0">[05] CONTRIBUTION ACTIVITY</text>
+<text x="404" y="19" text-anchor="end" font-family="monospace" font-size="10" fill="#58734A">@RTX08</text></svg>

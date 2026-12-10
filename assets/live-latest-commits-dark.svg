@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="418" height="160" viewBox="0 0 418 160" role="img" aria-label="Latest commits across selected repositories">
+<rect x="0.5" y="0.5" width="417" height="159" fill="#090D08" stroke="#344B32" stroke-width="1"/>
+<rect x="1" y="1" width="416" height="24" fill="#202A21"/>
+<line x1="1" y1="25.5" x2="417" y2="25.5" stroke="#344B32" stroke-width="1"/>
+<circle cx="14" cy="13" r="3.2" fill="#344B32"/><circle cx="25" cy="13" r="3.2" fill="#344B32"/><circle cx="36" cy="13" r="3.2" fill="#344B32"/>
+<text x="49" y="16.5" font-family="monospace" font-size="10" font-weight="700" fill="#C4E6A0">[latest commits]</text>
+<text x="403" y="16.5" text-anchor="end" font-family="monospace" font-size="9.5" fill="#58734A">@RTX08</text>
+<text x="16" y="62" font-family="monospace" font-size="10" fill="#C4E6A0">no commits yet</text>
+<text x="16" y="82" font-family="monospace" font-size="9" fill="#58734A">push to any repository and this panel fills itself</text>
+</svg>

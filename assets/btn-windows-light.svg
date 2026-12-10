@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="92" height="30" viewBox="0 0 92 30" role="img" aria-label="Windows">
+  <rect x="0.5" y="0.5" width="91" height="29" fill="#FBFAF2" stroke="#BCC8AE" stroke-width="1"/>
+  <svg x="10" y="7" width="16" height="16" viewBox="0 0 128 128"><g fill="#00ADEF"><path fill="#00ADEF" d="M126 1.637l-67 9.834v49.831l67-.534zM1.647 66.709l.003 42.404 50.791 6.983-.04-49.057zm56.82.68l.094 49.465 67.376 9.509.016-58.863zM1.61 19.297l.047 42.383 50.791-.289-.023-49.016z"/></g></svg>
+  <text x="34" y="19" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#202A21">Windows</text>
+</svg>

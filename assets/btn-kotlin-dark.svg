@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="85" height="30" viewBox="0 0 85 30" role="img" aria-label="Kotlin">
+  <rect x="0.5" y="0.5" width="84" height="29" fill="#090D08" stroke="#344B32" stroke-width="1"/>
+  <svg x="10" y="7" width="16" height="16" viewBox="0 0 24 24"><g fill="#9A78FF"><path d="M24 24H0V0h24L12 12Z"/></g></svg>
+  <text x="34" y="19" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#C4E6A0">Kotlin</text>
+</svg>
